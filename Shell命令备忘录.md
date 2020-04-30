@@ -283,3 +283,6 @@ ltrace 能够跟踪进程的库函数调用，它会显现出调用了哪个库�
 -ttt       在输出中的每一行前加上时间信息，精确到微秒，而且时间表示为UNIX时间截。例如1486111461.650434
 -T          显示每次调用所花费的时间
 -u username 以username的UID和GID执行所跟踪的命令
+
+数据结构：
+https://hit-alibaba.github.io/interview/basic/algo/Linked-List.html
